@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dmcrypt-keyring-state-validator"
+version = "1.0.0"
+description = "Verify dm-crypt/LUKS keyring rotation: cached mapping keys, block-device ownership, mount races and recovery order"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "feedback/uid69105" }]
+dependencies = []
+
+[tool.setuptools]
+packages = ["dmcrypt_validator"]
